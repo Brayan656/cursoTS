@@ -1,0 +1,17 @@
+Se puede instalar solo type script sin necesidad de un framework con el comando: 
+        npm i -g typescript
+Se requere previamente haber instalado nodejs
+Para conocer la version de typescript se una el comando:
+        tsc -v
+
+
+Para iniciar un proyecto con typescript se usa el comando:
+        tsc --init
+Este comando crea un archivo de configuracion con algunas caracteristicas generales de typescript
+
+para compilar los archivos creados en typescript y que el navegador o node puede reconocer y ejecutar estos mismos archivos,
+se debe ingresar el comando:
+    tsc *ruta_archivo*/*nombre_archivo*
+
+Los programas de node se ejecyan con el comando:
+        node "ruta_archivo"/"nombre_archivo"
